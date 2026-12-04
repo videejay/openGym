@@ -160,7 +160,7 @@ function SegmentFigure({ values, prev, unit, body }) {
     <div className="bodyseg">
       {box('trunk')}
       <div className="bodyseg-side">{box('armR')}{box('legR')}</div>
-      <div className="bodyseg-fig"><BodyMap side="front" body={body} /></div>
+      <div className="bodyseg-fig" aria-hidden="true"><BodyMap side="front" body={body} /></div>
       <div className="bodyseg-side">{box('armL')}{box('legL')}</div>
     </div>
   </>
